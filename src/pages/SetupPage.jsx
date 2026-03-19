@@ -8,9 +8,6 @@ export default function SetupPage({ room, setRoom, savedDesigns, onContinue, onL
                 <div className="flex items-center gap-3 mb-6 border-b pb-4">
                     <h1 className="text-2xl font-bold text-gray-800">Room Specifications</h1>
                 </div>
-
-                <p className="text-gray-500 text-sm mb-6">Set up your room dimensions before adding furniture. You can return here to change it later.</p>
-
                 <div className="space-y-6">
                     <div className="bg-gray-50 p-4 rounded-xl border border-gray-100">
                         <div className="flex justify-between text-sm font-semibold text-gray-700 mb-2">
@@ -128,7 +125,7 @@ export default function SetupPage({ room, setRoom, savedDesigns, onContinue, onL
                     Continue to 2D Design <ArrowRight size={20} />
                 </button>
 
-                {savedDesigns.length > 0 && (
+                {/* {savedDesigns.length > 0 && (
                     <div className="mt-8 pt-6 border-t border-gray-100">
                         <h3 className="text-sm font-bold text-gray-500 uppercase mb-3">Or Load Saved Design</h3>
                         <div className="space-y-2">
@@ -144,7 +141,7 @@ export default function SetupPage({ room, setRoom, savedDesigns, onContinue, onL
                             ))}
                         </div>
                     </div>
-                )}
+                )} */}
             </div>
         </div>
     );

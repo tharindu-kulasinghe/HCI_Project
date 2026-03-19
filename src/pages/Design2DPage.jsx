@@ -35,9 +35,9 @@ export default function Design2DPage({
         </div>
 
         <div className="flex gap-2">
-          <button onClick={onSave} className="bg-white/90 backdrop-blur hover:bg-white text-gray-700 px-4 py-2 rounded-lg shadow border border-gray-200 flex items-center gap-2 font-medium transition">
+          {/* <button onClick={onSave} className="bg-white/90 backdrop-blur hover:bg-white text-gray-700 px-4 py-2 rounded-lg shadow border border-gray-200 flex items-center gap-2 font-medium transition">
             <Save size={16} /> Save
-          </button>
+          </button> */}
           <button onClick={() => { onView3D(); }} className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg shadow-lg flex items-center gap-2 font-bold transition">
             View in 3D <Layers size={18} />
           </button>
