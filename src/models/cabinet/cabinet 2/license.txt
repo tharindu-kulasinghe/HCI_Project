@@ -1,0 +1,11 @@
+Model Information:
+* title:	Cabinet
+* source:	https://sketchfab.com/3d-models/cabinet-798fc15569e745f0af9ded76b497b167
+* author:	RG_models (https://sketchfab.com/RG_models)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Cabinet" (https://sketchfab.com/3d-models/cabinet-798fc15569e745f0af9ded76b497b167) by RG_models (https://sketchfab.com/RG_models) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Pipo Chair [derivative]
+* source:	https://sketchfab.com/3d-models/pipo-chair-derivative-f2abd794d7fd4d80b1063446e8851622
+* author:	romullus (https://sketchfab.com/romullus)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Pipo Chair [derivative]" (https://sketchfab.com/3d-models/pipo-chair-derivative-f2abd794d7fd4d80b1063446e8851622) by romullus (https://sketchfab.com/romullus) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
