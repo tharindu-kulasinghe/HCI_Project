@@ -2,20 +2,15 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#1f2937" />
     
-    <!-- Preconnect to external resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
-    <!-- Preload critical assets -->
     <link rel="modulepreload" href="/src/main.jsx">
     
-    <!-- Optimize rendering -->
     <style>
-      /* Critical CSS for faster initial paint */
       body {
         margin: 0;
         background-color: #1f2937;
@@ -23,12 +18,10 @@
         -moz-osx-font-smoothing: grayscale;
       }
       
-      /* Prevent layout shift */
       #root {
         min-height: 100vh;
       }
       
-      /* GPU acceleration hint */
       .gpu-accelerated {
         transform: translateZ(0);
         will-change: transform;
